@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "base_environment": "ENV_SYNTH_BASE_V1",
+  "first_replication": 1000,
+  "replications": 160,
+  "s8": {
+    "scenario_id": "S8_ABANDONMENT",
+    "mean_patience_min": 90.0
+  },
+  "e2": {
+    "bypass_limits": [2, 4],
+    "eligible_wait_min": [15, 25]
+  },
+  "e3": {
+    "queue_bin_min": 15
+  }
+}
