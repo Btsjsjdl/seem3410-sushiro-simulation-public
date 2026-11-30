@@ -1,0 +1,28 @@
+{
+  "source_archive_sha256": "8447e66c2db8eadcb731bc92d2c7d200734846518c7db9bea01e7ec0401cf812",
+  "sushi_stores_in_metadata": 11,
+  "selected_stores": 11,
+  "selected_store_dates": 834,
+  "first_visit_date": "2016-01-02",
+  "last_visit_date": "2017-05-16",
+  "selected_bookings": 1014,
+  "screen_counts": {
+    "sushi_rows": 1816,
+    "outside_window": 549,
+    "out_of_scope_size": 253,
+    "repeated_field_tuple_retained": 5
+  },
+  "counts_by_block": [
+    450,
+    538,
+    26
+  ],
+  "counts_by_size": [
+    10,
+    502,
+    141,
+    183,
+    100,
+    78
+  ]
+}

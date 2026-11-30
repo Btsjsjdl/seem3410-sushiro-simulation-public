@@ -45,6 +45,25 @@ contain the saved numerical evidence. The first contains the original study
 and the second the S8 and course analyses. The manifests record checksums,
 input configuration and replication IDs. The ZIP is a snapshot of this release.
 
+## Reproduce the sushi booking sensitivity
+
+The *Recruit Restaurant Visitor Forecasting* dataset on Kaggle provides
+scheduled visit times and booked party sizes. This sensitivity uses 1,014
+bookings of sizes 1–6 in the 17:30–21:30 window at stores categorized as Sushi.
+The time shares redistribute the same 33.2 expected bookings per evening.
+The Base assumptions supply walk-in arrivals, physical check-ins and
+departures. The booking-time distribution and party mix vary together.
+
+```text
+python -B 07_Experiments/run_kaggle_sushi_sensitivity.py --profile 07_Experiments/results/kaggle_sushi/booking_profile.json --output rerun/kaggle_sushi
+```
+
+Use `--archive` instead of `--profile` to recompute the counts directly from
+the Kaggle archive `anvesh525/recruit-restaurant-visitor-forecasting-data`.
+The archive contains `hpg_reserve.csv` and `hpg_store_info.csv`. The packaged
+profile records its checksum and the selection counts. The saved sensitivity
+outputs are under `07_Experiments/results/kaggle_sushi`.
+
 ## Attribution
 
 The project uses original Python code and synthetic data. SEEM3410 course
