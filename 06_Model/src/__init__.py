@@ -1,9 +1,4 @@
-"""SEEM3410 Sushiro Evening-Peak Discrete-Event Simulation Package.
-
-Original project code authored for SEEM3410 Team Project under D-019/D-020 and
-03_Sushiro_Development/CURRENT_MODEL_CONTRACT.md. Does not copy or modify
-instructor-supplied TeachingCode files.
-"""
+"""Discrete-event simulation for the SEEM3410 Sushiro seating study."""
 
 from .schema import (
     Channel, CompositeSetSpec, EventPriority, PartyRecord, PartyStatus,

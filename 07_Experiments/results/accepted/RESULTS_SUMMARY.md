@@ -1,8 +1,9 @@
 # Accepted Synthetic Scenario Results
 
-Master seed 20261106; 160 disjoint production replications per cell.
-No branch observations, parameter fitting or empirical validation.
-Source: production CSVs and verification receipts; values below are rounded only for display.
+The original study uses assumed inputs and 160 matched evenings per
+scenario, with master seed 20261106. The tables report rounded values
+from the production CSVs. See the separate sushi booking sensitivity in
+the [README](../../../README.md#sushi-booking-sensitivity).
 
 | Policy | Conditional new-cohort mean wait (min/party) | People by 240, incl carry-in | People by 330, incl carry-in | Unfinished admitted parties at 330 |
 | --- | ---: | ---: | ---: | ---: |
@@ -42,8 +43,5 @@ seating, administrative cancellation or follow-up. Restricted delay retains
 the full remaining follow-up penalty for a party not seated. Neither metric
 identifies real abandonment or eventual waiting to service.
 
-The sensitivity grid identifies scenario trade-offs, not a continuous
-switching threshold or universally preferred policy. A/B remains an owner choice.
-
-Precision goals met: 70/72.
-Unmet goals remain in the precision receipt. More simulation cannot establish branch validity.
+The study met 70 of 72 precision targets. The
+[precision receipt](precision_receipt.json) lists the two exceptions.

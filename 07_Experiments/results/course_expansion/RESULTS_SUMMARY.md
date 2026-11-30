@@ -1,10 +1,8 @@
 # Sushiro Course Expansion Results
 
-The 160 matched synthetic evenings support the original throughput and
-small-party waiting trade-off. Under the added patience assumption, A and B
-still seat more people than Reference. B gives up an estimated 0.73 admissions
-per evening relative to A and loses fewer small parties to abandonment.
-The paired 95% interval for A's throughput lead over B spans zero.
+In the patience scenario, A and B seat more people than Reference.
+A seats an estimated 0.73 more people per evening than B, with a paired
+95% interval that includes zero. More small parties leave under A.
 
 ## S8 Small-party Abandonment
 
@@ -91,5 +89,5 @@ expansion cases. The independent CSV audit recomputed 66 cell summaries,
 frontier points and 10,240 per-replication queue bins. Each production
 PNG received a visual check. A fresh run reproduced all eight numerical
 CSVs and all six PNG/SVG files byte for byte.
-[Methods and rerun commands](../../COURSE_EXPANSION.md) and
+[Rerun commands](../../../README.md#reproduce-the-experiments) and
 [production manifest](run_manifest.json).

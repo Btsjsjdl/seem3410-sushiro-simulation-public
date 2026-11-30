@@ -84,7 +84,7 @@ def select_party_for_booth(
             party = active_queue[idx]
             if 4 <= party.party_size <= max_group:
                 return idx
-        # Pass 3: fallback to earliest compatible smaller party in rank order
+        # Pass 3: select the earliest fitting party of any size.
         for idx, party in enumerate(active_queue):
             if 1 <= party.party_size <= booth_capacity:
                 return idx

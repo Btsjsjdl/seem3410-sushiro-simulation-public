@@ -67,7 +67,7 @@ def build_layout_resources(config: ScenarioConfig) -> Tuple[List[ResourceUnit], 
             )
             seat_counter += 1
 
-    # Pre-declare feasible composite sets for 7-12 persons (D-014, D-017)
+    # Define feasible seat combinations for parties of 7-12.
     composite_specs: List[CompositeSetSpec] = []
     if config.num_booths_6 >= 1 and len(config.counter_bars) >= 1 and config.counter_bars[0] >= 3:
         composite_specs.append(
