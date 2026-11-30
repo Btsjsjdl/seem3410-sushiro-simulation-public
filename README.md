@@ -80,8 +80,3 @@ Across 160 matched evenings, B seats 8.35 more people than Reference
 (paired 95% CI [7.15, 9.55]) and adds 10.30 minutes to seated small-party
 waits (paired 95% CI [9.27, 11.33]). The separate S8 experiment keeps the
 original Base booking inputs and varies patience.
-
-## Attribution
-
-SEEM3410 course materials informed the simulation and comparisons.
-OpenAI Codex and ChatGPT assisted with design, coding, testing and analysis.
